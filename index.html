@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alrazi Portfolio</title>
+<link href="#//fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Roboto', sans-serif; line-height: 1.6; background: #0d0d0d; color: #e0e0e0; }
+
+  a { text-decoration: none; transition: 0.3s; }
+
+  /* Header */
+  header {
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+  header h1 { font-size: 2.8rem; margin-bottom: 0.5rem; color: #fff; }
+  header p { font-size: 1.2rem; color: #ccc; }
+
+  /* Sections */
+  section { max-width: 1100px; margin: 3rem auto; padding: 3rem 1rem; border-radius: 10px; }
+  section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #ffcc00;
+    border-bottom: 3px solid #ffcc00;
+    display: block;      /* important */
+    text-align: center;  /* ensure center */
+    width: fit-content;  /* optional, nice underline */
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 0.3rem;
+  }
+
+  /* Alternate dark section backgrounds */
+  .section-dark { background: #1a1a1a; }
+  .section-darker { background: #222; }
+
+  /* About Section */
+  .about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    color: #e0e0e0;
+    align-items: center;
+  }
+  .about img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    flex: 1 1 50%;
+  }
+  .about-text { 
+    flex: 1 1 50%; 
+    text-align: left;
+  }
+  .about-text p { margin-bottom: 1rem; }
+  .btn { display: inline-block; background: #ffcc00; color: #111; padding: 0.5rem 1rem; border-radius: 6px; font-weight: bold; transition: 0.3s; margin-top: 1rem; text-align: left; }
+  .btn:hover { background: #e6b800; }
+
+  /* Grid Layout */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; justify-items: center; }
+
+  /* Project Card */
+  .card { background: #333; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); overflow: hidden; transition: transform 0.3s, box-shadow 0.3s; color: #e0e0e0; text-align: center; }
+  .card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.7); }
+  .card img { width: 100%; display: block; }
+  .card-content { padding: 1rem; text-align: center; }
+  .card-content h3 { font-size: 1.3rem; margin-bottom: 0.5rem; color: #ffcc00; }
+  .card-content p { font-size: 0.95rem; margin-bottom: 0.8rem; color: #ccc; }
+  .card-content a { display: inline-block; background: #ffcc00; color: #111; padding: 0.4rem 0.8rem; border-radius: 5px; font-size: 0.9rem; transition: 0.3s; font-weight: bold; }
+  .card-content a:hover { background: #e6b800; }
+
+  /* Contact Section */
+  .contact-text { text-align: center; }
+
+  /* Footer */
+  footer { padding: 2rem 1rem; background: #111; color: #ccc; font-size: 0.95rem; text-align: center; }
+
+  @media (max-width: 1024px) {
+    .about { flex-direction: column; text-align: center; }
+    .about-text { text-align: left; }
+    .btn { text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <h1>👋 Hi, I'm Alrazi</h1>
+  <p>Figma UI/UX Designer & WordPress Developer</p>
+</header>
+
+<!-- About Section -->
+<section class="section-dark">
+  <h2>👤 About Me</h2>
+  <div class="about">
+    <img src="assets/profile.jpg" alt="[Your Name] Photo">
+    <div class="about-text">
+      <p>Hello! I'm [Your Name], a passionate Figma designer and WordPress developer. I craft modern, user-friendly designs and functional websites.</p>
+      <p>With experience in [X] years, I specialize in responsive interfaces, UI/UX design, and WordPress development for businesses and personal projects.</p>
+      <a class="btn" href="#//linkedin.com/in/yourprofile" target="_blank">Visit My Profile</a>
+    </div>
+  </div>
+</section>
+
+<!-- Figma Designs Section -->
+<section class="section-darker">
+  <h2>🎨 Figma Design Portfolio</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="assets/figma1.png" alt="Figma Project 1">
+      <div class="card-content">
+        <h3>Figma Project 1</h3>
+        <p>Landing Page Design with modern UI/UX approach.</p>
+        <a href="#//figma.com/file/xxxxx1" target="_blank">View in Figma</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="assets/figma2.png" alt="Figma Project 2">
+      <div class="card-content">
+        <h3>Figma Project 2</h3>
+        <p>Mobile App UI design with interactive prototypes.</p>
+        <a href="#//figma.com/file/xxxxx2" target="_blank">View in Figma</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="assets/figma3.png" alt="Figma Project 3">
+      <div class="card-content">
+        <h3>Figma Project 3</h3>
+        <p>Dashboard UI design for analytics platform.</p>
+        <a href="#//figma.com/file/xxxxx3" target="_blank">View in Figma</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="assets/figma4.png" alt="Figma Project 4">
+      <div class="card-content">
+        <h3>Figma Project 4</h3>
+        <p>E-commerce website UI with responsive design.</p>
+        <a href="#//figma.com/file/xxxxx4" target="_blank">View in Figma</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="assets/figma5.png" alt="Figma Project 5">
+      <div class="card-content">
+        <h3>Figma Project 5</h3>
+        <p>Landing page with modern typography and color scheme.</p>
+        <a href="#//figma.com/file/xxxxx5" target="_blank">View in Figma</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WordPress Projects Section -->
+<section class="section-dark">
+  <h2>🌐 WordPress Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="card-content">
+        <h3>WordPress Project 1</h3>
+        <p>Wbsite design for Home automation solutions company</p>
+        <a href="https://www.ascia.ca/" target="_blank">Live Demo</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-content">
+        <h3>WordPress Project 2</h3>
+        <p>Company Website design for transportation solution</p>
+        <a href="https://qickscooters.com/" target="_blank">Live Demo</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-content">
+        <h3>WordPress Project 3</h3>
+        <p>Custom e-Commerce website design for Generator company</p>
+        <a href="https://factorypure.com" target="_blank">Live Demo</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-content">
+        <h3>WordPress Project 4</h3>
+        <p>Real Estate Website design with MLS IDX integration</p>
+        <a href="https://www.whiteoakrealestatesc.com/" target="_blank">Live Demo</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-content">
+        <h3>WordPress Project 5</h3>
+        <p>Real Estate Website design with custom property page.</p>
+        <a href="#//wordpress5.com" target="_blank">Live Demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section-darker">
+  <h2>📩 Contact Me</h2>
+  <div class="contact-text">
+    <p>📧 Email: colourdefine@gmail.com</p>
+	<p>🌍 Fiverr Portfolio: <a href="https://www.fiverr.com/colourdefine" target="_blank" style="color:#ffcc00;">Fiverr</a></p>
+    <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/chowdhury-alraji/" target="_blank" style="color:#ffcc00;">linkedin</a></p>
+     </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>⭐ Thanks for visiting my portfolio!</p>
+</footer>
+
+</body>
+</html>
